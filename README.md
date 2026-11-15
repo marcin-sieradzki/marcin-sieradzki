@@ -1,31 +1,42 @@
 # Hi, I'm Marcin
 
-Lead Frontend Engineer in Copenhagen. I build agentic software development tools (coding-agent pipelines, the harnesses that keep them safe, and the evals that show they work) on top of 6+ years of product and design system engineering. TypeScript-first.
+Lead software engineer in Copenhagen, with 6+ years of shipping production systems for large organisations. I work with AI agents and put them into the software lifecycle and the design system, as a software factory: a ticket or a brief goes in, specialised agents do the work, and tests, evals and verification checks decide what reaches a human for review. TypeScript-first.
+
+**[marcinsieradzki.com](https://marcinsieradzki.com)**
 
 ## What I work on
 
-- **Agents that ship real UI.** At Grundfos I built GDS Studio: designers describe a screen in plain words and an agent builds a working prototype with the real design system. About 20 designers, 150 prototypes, minutes instead of hours.
-- **The system decides, not the agent.** Every agent result goes through a validator, typecheck, build and runtime sweep, with up to 2 automatic fix rounds and an eval set run before each release.
-- **Design systems.** One of the main developers of the Maersk Design System (69 Lit web components, 90% adoption across 467+ repos), and built the Grundfos design system from zero (60 components, WCAG 2.2 AA).
+**Grundfos** · Lead Software Engineer · Dec 2024 to present
 
-That work is internal, so it isn't on this profile. What's public is below.
+- **Grundfos design system.** Built from zero on React Aria, and I own its technical direction as lead in a team of 5: 65 components, adoption around 70%. It is made for agents as much as for people: registries say what exists, and a validator blocks unknown components and invented tokens.
+- **GDS Studio**, my own idea. A designer writes a brief and an AI agent builds a working React prototype from the real design system components and tokens. In a pilot with about 20 designers: 150 prototypes, minutes instead of hours.
+- **Software factory.** A ticket goes in, specialised agents run with evals, tests and verification skills, and a human-reviewed pull request comes out. Another developer and I build GDS Studio with it.
+- **Component Factory.** An agreed Figma component and its docs page go in, and a draft pull request with code, tests, stories and docs comes out. 18 components merged, each in about 60 minutes.
+- **The system decides, not the agent.** Every pass goes through a validator, typecheck, build and runtime sweep, with two fix rounds, in a sandbox where permissions fail closed. An eval harness with dev and holdout sets measures every release.
 
-## Building in public
+**Maersk** · Senior Software Engineer · Nov 2021 to Dec 2024
 
-**[Mylder](https://github.com/marcin-sieradzki/mylder)** · [live app](https://mylder-liard.vercel.app) · [simulated demo](https://marcin-sieradzki.github.io/mylder/)
+- **[Maersk Design System](https://designsystem.maersk.com).** Third-largest contributor (2,600+ commits): 70 framework-agnostic Lit web components from one token source for 5 brands, used in 467+ UI repositories with 90% adoption. I led the v1 to v2 upgrade with codemods and a migration guide.
+- **Schedules on Maersk.com**, one of the most visited pages on the site with millions of views every day.
 
-A live map of Copenhagen's buses, S-tog, metro and trains that is honest about how fresh each position is: every vehicle is Live, Ageing, Estimated, Timetable only or No signal, and the map never dresses one up as another. Every vehicle moves along its route, with vehicle and stop panels, a City pulse, a searchable vehicle list and disruptions, in English and Danish, light and dark. Next.js, React 19, MapLibre with deck.gl, and an Effect tracker on the server. It's live on Vercel and runs on the timetable, with SIRI-ET delays coming next and the Rejseplanen API once its key arrives. The simulated demo runs that tracker in a Web Worker in your browser, with every data state on show.
+That work is internal, so the code isn't on this profile. What's public is below.
+
+## Built in my own time
+
+**[Mylder](https://github.com/marcin-sieradzki/mylder)** · [live app](https://mylder-liard.vercel.app/en)
+
+A live map of Copenhagen's buses, S-tog, metro and trains that is honest about how fresh each position is: every vehicle is Live, Ageing, Estimated, Timetable only or No signal, and the map never dresses one up as another. Built on Perron.
 
 **[Perron](https://github.com/marcin-sieradzki/perron)** · [docs](https://perron-pearl.vercel.app)
 
-Mylder's design system, published as [`@mylder/perron`](https://www.npmjs.com/package/@mylder/perron): design tokens on the W3C DTCG 2025.10 spec, icons, the Mylder mark, and 68 React components and patterns on Base UI, in four locales. It comes with an MCP server, [`@mylder/perron-mcp`](https://www.npmjs.com/package/@mylder/perron-mcp), so coding agents read the tokens, the docs and the pinned library references, and its components are built by an agent factory: a spec goes in, and code, stories, tests and docs come out through a code review gate.
+Mylder's design system, published as [`@mylder/perron`](https://www.npmjs.com/package/@mylder/perron): 54 components, 14 patterns and 280 design tokens on the W3C DTCG spec, React 19 on Base UI, in four languages. Its MCP server, [`@mylder/perron-mcp`](https://www.npmjs.com/package/@mylder/perron-mcp), lets coding agents read the tokens and docs directly.
 
-Both are built with Claude Code from GitHub issues: a spec, tracer-bullet tickets, test-first builds and an automated review on every pull request.
+Both are built solo with coding agents, through the same kind of factory: a spec goes in, and reviewed pull requests come out.
 
 ## Stack
 
-TypeScript, React, Next.js, Vue 3, Lit, Node.js, Effect · Claude Code, Claude Agent SDK, GitHub Copilot SDK, MCP · Vitest, Playwright, Cypress, Storybook, GitHub Actions
+TypeScript, React, Vue 3, Lit, Node.js, Electron · Claude Code, Claude Agent SDK, GitHub Copilot SDK, MCP, eval harnesses · Vitest, Playwright, Cypress, Storybook, GitHub Actions
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/marcin-sieradzki-5a9774150/) · marcin.sieradzki97@gmail.com
+[marcinsieradzki.com](https://marcinsieradzki.com) · [LinkedIn](https://www.linkedin.com/in/marcin-sieradzki-5a9774150/) · marcin.sieradzki97@gmail.com
