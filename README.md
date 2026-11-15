@@ -23,11 +23,11 @@ That work is internal, so the code isn't on this profile. What's public is below
 
 ## Built in my own time
 
-**[Mylder](https://github.com/marcin-sieradzki/mylder)** · [live app](https://mylder-liard.vercel.app/en)
+**[Mylder](https://github.com/marcin-sieradzki/mylder)** · [live app](https://mylder.marcinsieradzki.com/en)
 
 A live map of Copenhagen's buses, S-tog, metro and trains that is honest about how fresh each position is: every vehicle is Live, Ageing, Estimated, Timetable only or No signal, and the map never dresses one up as another. Built on Perron.
 
-**[Perron](https://github.com/marcin-sieradzki/perron)** · [docs](https://perron-pearl.vercel.app)
+**[Perron](https://github.com/marcin-sieradzki/perron)** · [docs](https://perron.marcinsieradzki.com)
 
 Mylder's design system, published as [`@mylder/perron`](https://www.npmjs.com/package/@mylder/perron): 54 components, 14 patterns and 280 design tokens on the W3C DTCG spec, React 19 on Base UI, in four languages. Its MCP server, [`@mylder/perron-mcp`](https://www.npmjs.com/package/@mylder/perron-mcp), lets coding agents read the tokens and docs directly.
 
