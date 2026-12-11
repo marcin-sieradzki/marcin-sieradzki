@@ -33,7 +33,7 @@ A live crypto trading screen for ten markets on Coinbase's public feed, built to
 - **Honest when the feed breaks.** A skipped sequence number marks the order book as stale and rebuilds it from a fresh snapshot, and paper trading pauses until it is live again.
 - 19 architecture decision records, WCAG 2.2 AA in dark and light themes, React 19, TypeScript, Zustand, Vite, hosted as a static site on Vercel.
 
-Architecture diagrams for the frontend and the data side are in the [project README](https://github.com/marcin-sieradzki/live-market-view#how-it-works).
+Architecture diagrams for the frontend and the data side are in the [project README](https://github.com/marcin-sieradzki/live-market-view#architecture-at-a-glance).
 
 **[Mylder](https://github.com/marcin-sieradzki/mylder)** · [live app](https://mylder.marcinsieradzki.com/en)
 
